@@ -11,5 +11,6 @@ git checkout
 git switch
 git branch
 git branch -c sample-login
+git branch -D sample-login
 
 
