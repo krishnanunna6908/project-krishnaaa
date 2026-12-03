@@ -1,0 +1,13 @@
+git tools
+git add filename
+git status
+git commit -m "message"
+git status
+git push
+git pull
+git log
+git log --oneline
+git checkout
+git switch
+git branch
+
