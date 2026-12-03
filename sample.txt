@@ -1,0 +1,10 @@
+mahesh
+karthik
+git bash
+git add .
+git status
+git commit -m 
+git log
+git push 
+git pull
+
