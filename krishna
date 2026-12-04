@@ -12,5 +12,7 @@ git switch
 git branch
 git branch -c sample-login
 git branch -D sample-login
+git reset --hard sampleid
+git cherry-pick commit id
 
 
